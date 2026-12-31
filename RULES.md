@@ -26,7 +26,8 @@ Read the modules relevant to the task:
 | Module | Path | When to read |
 | :--- | :--- | :--- |
 | Hard Ban-List | `core/anti-slop.md` | Always |
-| Visual & Layout | `visual/style.md` | Any UI, layout, theming, widgets, icons |
+| Visual & Layout | `visual/style.md` | Any UI, layout, sidebars, theming, widgets, icons |
+| Charts & Graphs | `visual/charts.md` | Any graphs, sparklines, metrics, data visualization |
 | Typography | `typography/fonts.md` | Any text, headings, data tables, Cyrillic/Latin UI |
 | Motion & Springs | `motion/jelly-springs.md` | Any animation, transition, hover/press, widget movement |
 | UI Audio & SFX | `audio/ui-sounds.md` | Any interactive app, web UI, desktop tool, game UI |

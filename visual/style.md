@@ -37,6 +37,11 @@ Default to a **deep monochrome dark theme** unless the user specifies light mode
 - **Unusual, intentional widget layouts:**
   - Prefer **bento grids**, asymmetric splits (e.g., split-screen auth with full-bleed photography on one side, clean dark form on the other), and floating pill navigation over generic top-bar + 3-card templates.
   - Group related settings/items into clean rounded containers with subtle internal dividers (Apple Settings / Dotify Account style).
+- **Left Sidebar & Vertical Sectioned Navigation:**
+  - **Icons are mandatory** on every nav item (`16px–18px` crisp vector icon, `gap: 10px–12px` to label). Never render a plain text-only wall of links.
+  - **Clear section separation:** Separate vertical groups with generous spacing (`20px–28px` between sections) plus a subtle muted section label (`11px–12px`, `rgba(255,255,255,0.38)`, `margin-bottom: 6px–8px`) or a soft hairline divider. Never cram sections together into one uniform list.
+  - **Visual hierarchy:** Active item gets a distinct rounded pill/squircle fill (`#1C1C20` or `rgba(255,255,255,0.09)`) with pure white text & icon. Inactive items stay muted (`rgba(255,255,255,0.55)`).
+  - **Breathing room:** Comfortable item height (`36px–40px`), `12px–14px` horizontal padding, and `12px–16px` outer padding inside the sidebar (or floating rounded sidebar container).
 - **Whitespace balance:**
   - Give hero elements and main focus areas clean breathing room (Antigravity / Zipply).
   - Keep lists, tables, pricing, and settings **compact and scannable** — never leave giant empty voids around narrow content.
